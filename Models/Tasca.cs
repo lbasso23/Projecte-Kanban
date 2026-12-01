@@ -53,6 +53,10 @@ namespace ProjecteKanban.Models
             get { return _responsableId; }
             set { _responsableId = value; }
         }
+        public string Codi
+        {
+            get { return ("#" + Id.ToString("000")); }
+        }
 
         // Mètodes
     }

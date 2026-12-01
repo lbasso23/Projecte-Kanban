@@ -29,6 +29,10 @@ namespace ProjecteKanban.Models
             get { return _cognom; }
             set { _cognom = value; }
         }
+        public string NomComplet
+        {
+            get { return (Nom + " " + Cognom).Trim(); }
+        }
 
         // Mètodes
     }
