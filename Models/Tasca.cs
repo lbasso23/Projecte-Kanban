@@ -1,8 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace ProjecteKanban.Models
 {
@@ -59,5 +55,9 @@ namespace ProjecteKanban.Models
         }
 
         // Mètodes
+        public bool EsPotMoureDeToDo()
+        {
+            return ResponsableId != null;
+        }
     }
 }

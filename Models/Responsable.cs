@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace ProjecteKanban.Models
+﻿namespace ProjecteKanban.Models
 {
     public class Responsable
     {
@@ -35,5 +29,9 @@ namespace ProjecteKanban.Models
         }
 
         // Mètodes
+        public bool EsPotEliminar(int tasquesAssignades)
+        {
+            return tasquesAssignades == 0;
+        }
     }
 }
