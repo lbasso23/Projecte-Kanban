@@ -8,6 +8,7 @@ namespace ProjecteKanban.Models
 {
     public class ColumnaEstat
     {
+        // Atributs
         private int _id;
         private string _nom;
         private int _ordre;
