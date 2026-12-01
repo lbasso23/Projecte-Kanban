@@ -1,6 +1,8 @@
-﻿namespace ProjecteKanban.Models
+﻿using ProjecteKanban.Helpers;
+
+namespace ProjecteKanban.Models
 {
-    public class Responsable
+    public class Responsable : ObservableObject
     {
         // Atributs
         private int _id;
@@ -11,17 +13,32 @@
         public int Id
         {
             get { return _id; }
-            set { _id = value; }
+            set
+            {
+                _id = value;
+                OnPropertyChanged();
+            }
+
         }
         public string Nom
         {
             get { return _nom; }
-            set { _nom = value; }
+            set
+            {
+                _nom = value;
+                OnPropertyChanged();
+                OnPropertyChanged(nameof(NomComplet));
+            }
         }
         public string Cognom
         {
             get { return _cognom; }
-            set { _cognom = value; }
+            set
+            {
+                _cognom = value;
+                OnPropertyChanged();
+                OnPropertyChanged(nameof(NomComplet));
+            }
         }
         public string NomComplet
         {

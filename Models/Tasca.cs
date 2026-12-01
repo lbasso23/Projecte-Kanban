@@ -1,8 +1,9 @@
-﻿using System;
+﻿using ProjecteKanban.Helpers;
+using System;
 
 namespace ProjecteKanban.Models
 {
-    public class Tasca
+    public class Tasca : ObservableObject
     {
         // Atributs
         private int _id;
@@ -17,37 +18,66 @@ namespace ProjecteKanban.Models
         public int Id
         {
             get { return _id; }
-            set { _id = value; }
+            set
+            {
+                _id = value;
+                OnPropertyChanged();
+                OnPropertyChanged(nameof(Codi));
+            }
         }
         public string Descripcio
         {
             get { return _descripcio; }
-            set { _descripcio = value; }
+            set
+            {
+                _descripcio = value;
+                OnPropertyChanged();
+            }
         }
         public DateTime DataCreacio
         {
             get { return _dataCreacio; }
-            set { _dataCreacio = value.Date; }
+            set
+            {
+                _dataCreacio = value.Date;
+                OnPropertyChanged();
+            }
         }
         public DateTime DataPrevisio
         {
             get { return _dataPrevisio; }
-            set { _dataPrevisio = value.Date; }
+            set
+            {
+                _dataPrevisio = value.Date;
+                OnPropertyChanged();
+            }
         }
         public Prioritat Prioritat
         {
             get { return _prioritat; }
-            set { _prioritat = value; }
+            set
+            {
+                _prioritat = value;
+                OnPropertyChanged();
+            }
         }
         public int ColumnaId
         {
             get { return _columnaId; }
-            set { _columnaId = value; }
+            set
+            {
+                _columnaId = value;
+                OnPropertyChanged();
+            }
         }
         public int? ResponsableId
         {
             get { return _responsableId; }
-            set { _responsableId = value; }
+            set
+            {
+                _responsableId = value;
+                OnPropertyChanged();
+            }
         }
         public string Codi
         {
