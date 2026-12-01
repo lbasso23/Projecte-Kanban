@@ -5,8 +5,49 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:ProjecteKanban.Views"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
+        Title="Tauler Kanban" Height="450" Width="800">
+    <!-- Grid Principal-->
+    <Grid Margin="30" Background="LightGray" >
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
         
+        <!-- Títol i botons -->
+        <Grid Grid.Row="0" >
+            <Label Content="Tauler Kanban" FontSize="26" FontWeight="Bold" HorizontalAlignment="Left"/>
+            
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                <Button x:Name="btnResponsables" Content="Responsables" Height="30" Width="100" Margin="0,0,10,0"/>
+                <Button x:Name="btnAfegirTasca" Content="+ Afegir tasca"  Height="30" Width="100" Background="LightBlue"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- Afegir 3 columnes -->
+        <Grid Grid.Row="1" Margin="0,10,0,0" Background="LightGray">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Columna 1 -->
+            <StackPanel Grid.Column="0" Margin="5">
+                <Label Content="To Do" FontSize="18" FontWeight="Bold"/>
+                <ListBox x:Name="llistaToDo" Height="250"/>
+            </StackPanel>
+
+            <!-- Columna 2 -->
+            <StackPanel Grid.Column="1" Margin="5">
+                <Label Content="In Progress" FontSize="18" FontWeight="Bold"/>
+                <ListBox x:Name="llistaInProgress" Height="250"/>
+            </StackPanel>
+
+            <!-- Columna 3 -->
+            <StackPanel Grid.Column="2" Margin="5">
+                <Label Content="Done" FontSize="18" FontWeight="Bold"/>
+                <ListBox x:Name="llistaDone" Height="250"/>
+            </StackPanel>
+        </Grid>
     </Grid>
 </Window>
