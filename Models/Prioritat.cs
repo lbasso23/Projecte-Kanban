@@ -6,7 +6,10 @@ using System.Threading.Tasks;
 
 namespace ProjecteKanban.Models
 {
-    internal class Prioritat
+    public enum Prioritat
     {
+        Baixa,
+        Mitjana,
+        Alta
     }
 }
