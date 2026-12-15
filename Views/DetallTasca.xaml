@@ -50,7 +50,7 @@ Title="DetallTasca">
             </Border>
         </StackPanel>
         <!-- //////////////////////////////////// -->
-        
+
         <!-- stackpanel de responsable -->
         <StackPanel Orientation="Horizontal" Margin="30,0,30,35">
             <Label Content="Responsable:" FontSize="16" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
