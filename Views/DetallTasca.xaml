@@ -1,67 +1,71 @@
 ﻿<Page x:Class="ProjecteKanban.Views.DetallTasca"
-xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-xmlns:local="clr-namespace:ProjecteKanban.Views"
-mc:Ignorable="d"
-d:DesignHeight="450" d:DesignWidth="800"
-Title="DetallTasca">
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:ProjecteKanban.Views"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Background="White"
+      Title="DetallTasca">
 
-    <!-- StackPanel Principal-->
-    <StackPanel Background="LightGray">
-
-        <Label Content="Detall Tasca" FontSize="26" FontWeight="Bold" HorizontalAlignment="Left" Margin="30,25,0,25"/>
-
-        <!-- stackpanel de titol -->
-        <StackPanel Orientation="Horizontal" Margin="30,0,30,20">
-            <Label Content="Títol:" FontSize="16" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
-            <TextBox x:Name="txtTitol" Width="450" Height="32" FontSize="15" VerticalContentAlignment="Center" Padding="5"/>
-        </StackPanel>
-
-        <!-- stackpanel de prioritat -->
-        <StackPanel Orientation="Horizontal" Margin="30,0,30,25">
-            <Label Content="Prioritat:" FontSize="16" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
-            <Border Background="White" Padding="10" Width="450">
-                <StackPanel Orientation="Horizontal">
-
-                    <!-- radio button per a la prioritat alta -->
-                    <RadioButton x:Name="rbAlta" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
-                        <Border Background="Red" Width="50" Height="25">
-                            <TextBlock Text="Alta" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"></TextBlock>
-                        </Border>
-                    </RadioButton>
-
-                    <!-- radio button per a la prioritat mitja -->
-                    <RadioButton x:Name="rbMitja" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
-                        <Border Background="Yellow" Width="50" Height="25">
-                            <TextBlock Text="Mitja" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"></TextBlock>
-                        </Border>
-                    </RadioButton>
-
-                    <!-- radio button per a la prioritat baixa -->
-                    <RadioButton x:Name="rbBaixa" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
-                        <Border Background="GreenYellow" Width="50" Height="25">
-                            <TextBlock Text="Baixa" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"></TextBlock>
-                        </Border>
-                    </RadioButton>
-
+    <!-- StackPanel Principal -->
+    <StackPanel Background="White" Margin="35,25,35,25">
+        <Label Content="Detall Tasca" FontSize="26" FontWeight="Bold" HorizontalAlignment="Left" Margin="0,0,0,20"/>
+        <Border Background="White" BorderBrush="Gray" BorderThickness="1" CornerRadius="8" 
+                Padding="25" Width="620" HorizontalAlignment="Left">
+            <StackPanel Background="White">
+                
+                <!-- stackpanel de titol -->
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,20">
+                    <Label Content="Títol:" FontSize="15" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
+                    <TextBox x:Name="txtTitol" Width="450" Height="34" FontSize="15" VerticalContentAlignment="Center" 
+                             Padding="8,0" Background="White" BorderBrush="Gray" BorderThickness="1" IsReadOnly="True"/>
                 </StackPanel>
-            </Border>
-        </StackPanel>
-        <!-- //////////////////////////////////// -->
 
-        <!-- stackpanel de responsable -->
-        <StackPanel Orientation="Horizontal" Margin="30,0,30,35">
-            <Label Content="Responsable:" FontSize="16" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
-            <ComboBox x:Name="cmbResponsable" Width="450" Height="32" FontSize="15" VerticalContentAlignment="Center"/>
-        </StackPanel>
+                <!-- stackpanel de prioritat -->
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,20">
+                    <Label Content="Prioritat:" FontSize="15" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
+                    <Border Background="White" BorderBrush="Gray" BorderThickness="1" CornerRadius="4" Padding="10" Width="450">
+                        <StackPanel Orientation="Horizontal" IsEnabled="False">
 
-        <!-- Botó inferior 
-        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="30,10,50,20">
-            <Button x:Name="btnTornarTauler" Content="Tornar Tauler" Background="White" FontSize="15" FontWeight="SemiBold"
-                    Padding="20,10" Click="btnTornarTauler_Click"/>
-        </StackPanel>
-        -->
+                            <!-- radio button per a la prioritat alta -->
+                            <RadioButton x:Name="rbAlta" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
+                                <Border Background="Red" Width="55" Height="25" CornerRadius="4">
+                                    <TextBlock Text="Alta" Foreground="White" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                            </RadioButton>
+
+                            <!-- radio button per a la prioritat mitja -->
+                            <RadioButton x:Name="rbMitja" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
+                                <Border Background="Yellow" Width="55" Height="25" CornerRadius="4">
+                                    <TextBlock Text="Mitja" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                            </RadioButton>
+
+                            <!-- radio button per a la prioritat baixa -->
+                            <RadioButton x:Name="rbBaixa" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
+                                <Border Background="GreenYellow" Width="55" Height="25" CornerRadius="4">
+                                    <TextBlock Text="Baixa" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                            </RadioButton>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+
+                <!-- stackpanel de responsable -->
+                <StackPanel Orientation="Horizontal">
+                    <Label Content="Responsable:" FontSize="15" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
+                    <ComboBox x:Name="cmbResponsable" Width="450" Height="34" FontSize="15" VerticalContentAlignment="Center" IsEnabled="False"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+
+        <!-- Botó inferior -->
+        <Grid Width="620" HorizontalAlignment="Left" Margin="0,20,0,0">
+            <Button x:Name="btnTornarTauler" Content="Tornar Tauler" Background="CornflowerBlue" Foreground="Black"
+                    FontSize="14" FontWeight="Bold" Padding="20,10" HorizontalAlignment="Right" 
+                    BorderBrush="Blue" BorderThickness="1" Click="btnTornarTauler_Click"/>
+        </Grid>
     </StackPanel>
 </Page>

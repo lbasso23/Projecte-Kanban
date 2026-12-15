@@ -24,5 +24,12 @@ namespace ProjecteKanban.Views
         {
             InitializeComponent();
         }
+        private void btnTornarTauler_Click(object sender, RoutedEventArgs e)
+        {
+            if (NavigationService != null && NavigationService.CanGoBack)
+            {
+                NavigationService.GoBack();
+            }
+        }
     }
 }
