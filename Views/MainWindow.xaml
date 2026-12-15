@@ -25,8 +25,8 @@
                         FontSize="14" FontWeight="Bold" Padding="16,9" Margin="0,0,12,0"
                         BorderBrush="Gray" BorderThickness="1"/>
 
-                <Button x:Name="btnAfegirTasca" Content="+ Afegir tasca" Background="CornflowerBlue" Foreground="White"
-                        FontSize="14" FontWeight="Bold" Padding="16,9" BorderThickness="0"/>
+                <Button x:Name="btnAfegirTasca" Content="+ Afegir tasca" Background="CornflowerBlue" Foreground="Black" 
+                        FontSize="14" FontWeight="Bold" Padding="16,9" BorderBrush="Blue" BorderThickness="1"/>
             </StackPanel>
         </Grid>
 
