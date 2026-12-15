@@ -55,6 +55,14 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
+    <Page Include="Views\DetallTasca.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\EditarTasca.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="Views\MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
@@ -68,6 +76,12 @@
     <Compile Include="Models\Prioritat.cs" />
     <Compile Include="Models\Responsable.cs" />
     <Compile Include="Models\Tasca.cs" />
+    <Compile Include="Views\DetallTasca.xaml.cs">
+      <DependentUpon>DetallTasca.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\EditarTasca.xaml.cs">
+      <DependentUpon>EditarTasca.xaml</DependentUpon>
+    </Compile>
     <Compile Include="Views\MainWindow.xaml.cs">
       <DependentUpon>MainWindow.xaml</DependentUpon>
       <SubType>Code</SubType>

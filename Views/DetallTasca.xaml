@@ -24,31 +24,44 @@ Title="DetallTasca">
             <Label Content="Prioritat:" FontSize="16" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
             <Border Background="White" Padding="10" Width="450">
                 <StackPanel Orientation="Horizontal">
-                    
+
                     <!-- radio button per a la prioritat alta -->
                     <RadioButton x:Name="rbAlta" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
                         <Border Background="Red" Width="50" Height="25">
                             <TextBlock Text="Alta" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"></TextBlock>
                         </Border>
                     </RadioButton>
-                    
+
                     <!-- radio button per a la prioritat mitja -->
                     <RadioButton x:Name="rbMitja" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
                         <Border Background="Yellow" Width="50" Height="25">
                             <TextBlock Text="Mitja" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"></TextBlock>
                         </Border>
                     </RadioButton>
-                    
+
                     <!-- radio button per a la prioritat baixa -->
                     <RadioButton x:Name="rbBaixa" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
                         <Border Background="GreenYellow" Width="50" Height="25">
                             <TextBlock Text="Baixa" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"></TextBlock>
                         </Border>
                     </RadioButton>
-                    
+
                 </StackPanel>
             </Border>
         </StackPanel>
         <!-- //////////////////////////////////// -->
+        
+        <!-- stackpanel de responsable -->
+        <StackPanel Orientation="Horizontal" Margin="30,0,30,35">
+            <Label Content="Responsable:" FontSize="16" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
+            <ComboBox x:Name="cmbResponsable" Width="450" Height="32" FontSize="15" VerticalContentAlignment="Center"/>
+        </StackPanel>
+
+        <!-- Botó inferior 
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="30,10,50,20">
+            <Button x:Name="btnTornarTauler" Content="Tornar Tauler" Background="White" FontSize="15" FontWeight="SemiBold"
+                    Padding="20,10" Click="btnTornarTauler_Click"/>
+        </StackPanel>
+        -->
     </StackPanel>
 </Page>
