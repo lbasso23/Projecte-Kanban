@@ -69,12 +69,38 @@
                     </ListBox>
                 </Grid>
             </Border>
-            <!-- Formulari de afegir responsables -->
+            <!-- formulari de afegir responsables -->
             <Border Grid.Column="1" Background="White" BorderBrush="Gray" BorderThickness="1" CornerRadius="8" Padding="15" Margin="10,0,0,0">
                 <StackPanel Background="White">
                     <Label x:Name="lblTitolFormulari" Content="Nou responsable" FontSize="17" FontWeight="Bold" Margin="0,0,0,10"/>
+
+                    <!-- stackpanel de nom -->
+                    <StackPanel Margin="0,0,0,12">
+                        <Label Content="Nom:" FontSize="15" FontWeight="Bold"/>
+                        <TextBox x:Name="txtNom" Height="34" FontSize="15" VerticalContentAlignment="Center" Padding="8,0" Background="White" BorderBrush="Gray" BorderThickness="1"/>
+                    </StackPanel>
+
+                    <!-- stackpanel de correu -->
+                    <StackPanel Margin="0,0,0,20">
+                        <Label Content="Correu:" FontSize="15" FontWeight="Bold"/>
+                        <TextBox x:Name="txtCorreu" Height="34" FontSize="15" VerticalContentAlignment="Center" Padding="8,0" Background="White" BorderBrush="Gray" BorderThickness="1"/>
+                    </StackPanel>
+
+                    <!-- button del formulari -->
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+
+                        <Button x:Name="btnCancellar" Content="Cancel·lar" Background="White" Foreground="Black" FontSize="14" 
+                                FontWeight="Bold" Padding="12,8" Margin="0,0,10,0" BorderBrush="Gray" BorderThickness="1">
+                        </Button>
+                        <Button x:Name="btnDesar" Content="Desar" Background="CornflowerBlue" Foreground="Black" FontSize="14" 
+                                FontWeight="Bold" Padding="16,8" BorderBrush="Blue" BorderThickness="1">
+                        </Button>
+                    </StackPanel>
                 </StackPanel>
             </Border>
         </Grid>
+        <!-- button inferior -->
+        <Button Grid.Row="2" x:Name="btnTornarTauler" Content="Tornar Tauler" Background="CornflowerBlue" Foreground="Black"
+                FontSize="14" FontWeight="Bold" Padding="20,10" HorizontalAlignment="Right" Margin="0,20,0,0" BorderBrush="Blue" BorderThickness="1"/>
     </Grid>
 </Page>
