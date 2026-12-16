@@ -15,14 +15,20 @@ using System.Windows.Shapes;
 
 namespace ProjecteKanban.Views
 {
-    /// <summary>
-    /// Lógica de interacción para EditarTasca.xaml
-    /// </summary>
     public partial class EditarTasca : Page
     {
         public EditarTasca()
         {
             InitializeComponent();
+        }
+
+        // metode per tornar al tauler principal
+        private void TornarTauler()
+        {
+            if (NavigationService != null && NavigationService.CanGoBack)
+            {
+                NavigationService.GoBack();
+            }
         }
 
         // Button de eliminar tasca
@@ -45,6 +51,27 @@ namespace ProjecteKanban.Views
         // Button per cancel·lar els canvis
         private void btnCancellar_Click(object sender, RoutedEventArgs e)
         {
+            TornarTauler();
+        }
+
+        // button per desar la tasca
+        private void btnDesar_Click(object sender, RoutedEventArgs e)
+        {
+            if (string.IsNullOrWhiteSpace(txtTitol.Text))
+            {
+                MessageBox.Show("Has d'introduir un títol.");
+                txtTitol.Focus();
+                return;
+            }
+
+            if (rbAlta.IsChecked != true && rbMitja.IsChecked != true && rbBaixa.IsChecked != true)
+            {
+                MessageBox.Show("Has de seleccionar una prioritat.");
+                return;
+            }
+
+            // Pendent guardar la tasca a la llista
+
             TornarTauler();
         }
     }

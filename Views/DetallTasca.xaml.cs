@@ -15,15 +15,14 @@ using System.Windows.Shapes;
 
 namespace ProjecteKanban.Views
 {
-    /// <summary>
-    /// Lógica de interacción para DetallTasca.xaml
-    /// </summary>
     public partial class DetallTasca : Page
     {
         public DetallTasca()
         {
             InitializeComponent();
         }
+
+        // metode per tornar al tauler principal
         private void btnTornarTauler_Click(object sender, RoutedEventArgs e)
         {
             if (NavigationService != null && NavigationService.CanGoBack)
