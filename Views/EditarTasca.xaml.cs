@@ -24,5 +24,28 @@ namespace ProjecteKanban.Views
         {
             InitializeComponent();
         }
+
+        // Button de eliminar tasca
+        private void btnEliminar_Click(object sender, RoutedEventArgs e)
+        {
+            MessageBoxResult resultat = MessageBox.Show(
+                "Segur que vols eliminar aqueta tasca?",
+                "Eliminar tasca",
+                MessageBoxButton.YesNo,
+                MessageBoxImage.Warning);
+
+            if(resultat == MessageBoxButton.Yes)
+            {
+                // pendent eliminar tasca
+
+                TornarTauler();
+            }   
+        }
+
+        // Button per cancel·lar els canvis
+        private void btnCancellar_Click(object sender, RoutedEventArgs e)
+        {
+            TornarTauler();
+        }
     }
 }
