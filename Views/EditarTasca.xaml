@@ -10,52 +10,72 @@
       Title="EditarTasca">
 
     <!-- StackPanel Principal -->
-    <StackPanel Background="LightGray">
+    <StackPanel Background="White" Margin="35,25,35,25">
+        <Label Content="Editar Tasca" FontSize="26" FontWeight="Bold" HorizontalAlignment="Left" Margin="0,0,0,20"/>
+        <Border Background="White" BorderBrush="Gray" BorderThickness="1" CornerRadius="8" 
+                Padding="25" Width="620" HorizontalAlignment="Left">
+            <StackPanel Background="White">
 
-        <Label Content="Editar Tasca" FontSize="26" FontWeight="Bold" HorizontalAlignment="Left" Margin="30,25,0,25"/>
-
-        <!-- stackpanel de titol -->
-        <StackPanel Orientation="Horizontal" Margin="30,0,30,20">
-            <Label Content="Títol:" FontSize="16" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
-            <TextBox x:Name="txtTitol" Width="450" Height="32" FontSize="15" VerticalContentAlignment="Center" Padding="5"/>
-        </StackPanel>
-
-        <!-- stackpanel de prioritat -->
-        <StackPanel Orientation="Horizontal" Margin="30,0,30,25">
-            <Label Content="Prioritat:" FontSize="16" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
-            <Border Background="White" Padding="10" Width="450">
-                <StackPanel Orientation="Horizontal">
-
-                    <!-- radio button per a la prioritat alta -->
-                    <RadioButton x:Name="rbAlta" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
-                        <Border Background="Red" Width="50" Height="25">
-                            <TextBlock Text="Alta" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                        </Border>
-                    </RadioButton>
-
-                    <!-- radio button per a la prioritat mitja -->
-                    <RadioButton x:Name="rbMitja" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
-                        <Border Background="Yellow" Width="50" Height="25">
-                            <TextBlock Text="Mitja" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                        </Border>
-                    </RadioButton>
-
-                    <!-- radio button per a la prioritat baixa -->
-                    <RadioButton x:Name="rbBaixa" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
-                        <Border Background="GreenYellow" Width="50" Height="25">
-                            <TextBlock Text="Baixa" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                        </Border>
-                    </RadioButton>
-
+                <!-- stackpanel de titol -->
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,20">
+                    <Label Content="Títol:" FontSize="15" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
+                    <TextBox x:Name="txtTitol" Width="450" Height="34" FontSize="15" VerticalContentAlignment="Center" 
+                             Padding="8,0" Background="White" BorderBrush="Gray" BorderThickness="1"/>
                 </StackPanel>
-            </Border>
-        </StackPanel>
 
-        <!-- stackpanel de responsable -->
-        <StackPanel Orientation="Horizontal" Margin="30,0,30,35">
-            <Label Content="Responsable:" FontSize="16" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
-            <ComboBox x:Name="cmbResponsable" Width="450" Height="32" FontSize="15" VerticalContentAlignment="Center"/>
-        </StackPanel>
+                <!-- stackpanel de prioritat -->
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,20">
+                    <Label Content="Prioritat:" FontSize="15" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
+                    <Border Background="White" BorderBrush="Gray" BorderThickness="1" CornerRadius="4" Padding="10" Width="450">
+                        <StackPanel Orientation="Horizontal">
 
+                            <!-- radio button per a la prioritat alta -->
+                            <RadioButton x:Name="rbAlta" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
+                                <Border Background="Red" Width="55" Height="25" CornerRadius="4">
+                                    <TextBlock Text="Alta" Foreground="White" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                            </RadioButton>
+
+                            <!-- radio button per a la prioritat mitja -->
+                            <RadioButton x:Name="rbMitja" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
+                                <Border Background="Yellow" Width="55" Height="25" CornerRadius="4">
+                                    <TextBlock Text="Mitja" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                            </RadioButton>
+
+                            <!-- radio button per a la prioritat baixa -->
+                            <RadioButton x:Name="rbBaixa" GroupName="Prioritat" Margin="0,0,25,0" VerticalContentAlignment="Center">
+                                <Border Background="GreenYellow" Width="55" Height="25" CornerRadius="4">
+                                    <TextBlock Text="Baixa" Foreground="Black" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                            </RadioButton>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+
+                <!-- stackpanel de responsable -->
+                <StackPanel Orientation="Horizontal">
+                    <Label Content="Responsable:" FontSize="15" FontWeight="Bold" Width="120" VerticalAlignment="Center"/>
+                    <ComboBox x:Name="cmbResponsable" Width="450" Height="34" FontSize="15" VerticalContentAlignment="Center"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+
+        <!-- Botons inferiors -->
+        <Grid Width="620" HorizontalAlignment="Left" Margin="0,20,0,0">
+            <Button x:Name="btnEliminar" Content="Eliminar Tasca" Background="Red" Foreground="White"
+                    FontSize="14" FontWeight="Bold" Padding="16,10" HorizontalAlignment="Left" 
+                    BorderBrush="DarkRed" BorderThickness="1" Click="btnEliminar_Click"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button x:Name="btnCancellar" Content="Cancel·lar" Background="White" Foreground="Black"
+                        FontSize="14" FontWeight="Bold" Padding="16,10" Margin="0,0,12,0" 
+                        BorderBrush="Gray" BorderThickness="1" Click="btnCancellar_Click"/>
+
+                <Button x:Name="btnDesar" Content="Desar" Background="CornflowerBlue" Foreground="Black"
+                        FontSize="14" FontWeight="Bold" Padding="24,10" 
+                        BorderBrush="Blue" BorderThickness="1" Click="btnDesar_Click"/>
+            </StackPanel>
+        </Grid>
     </StackPanel>
 </Page>
