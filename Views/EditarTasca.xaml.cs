@@ -35,17 +35,17 @@ namespace ProjecteKanban.Views
         private void btnEliminar_Click(object sender, RoutedEventArgs e)
         {
             MessageBoxResult resultat = MessageBox.Show(
-                "Segur que vols eliminar aqueta tasca?",
+                "Segur que vols eliminar aquesta tasca?",
                 "Eliminar tasca",
                 MessageBoxButton.YesNo,
                 MessageBoxImage.Warning);
 
-            if(resultat == MessageBoxButton.Yes)
+            if (resultat == MessageBoxResult.Yes)
             {
                 // pendent eliminar tasca
 
                 TornarTauler();
-            }   
+            }
         }
 
         // Button per cancel·lar els canvis
